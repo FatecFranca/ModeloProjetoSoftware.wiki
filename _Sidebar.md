@@ -1,4 +1,4 @@
-* [Atas](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/Modelo-de-Ata)
+* [Atas](https://github.com/FatecFranca/ModeloProjetoSoftware/wiki/Modelo-de-Ata)
 
 
 ####Planos de Projeto
