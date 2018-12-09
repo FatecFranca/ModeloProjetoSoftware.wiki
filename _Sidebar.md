@@ -1,5 +1,5 @@
 * [Atas](https://github.com/FatecFranca/ModeloProjetoSoftware/wiki/Modelo-de-Ata)
-
+* [Como criar Tarefa](https://github.com/FatecFranca/ModeloProjetoSoftware/wiki/Procedimento-para-Criar-uma-tarefa)
 
 ####Planos de Projeto
 * [Gerenciamento do Projeto](https://github.com/FatecFranca/DocumentacaoSoftware/wiki/Gerenciamento-de-Projeto)
