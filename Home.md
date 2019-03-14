@@ -15,8 +15,8 @@
 | Johnny Vaz              | [@johnnyvaz1](https://github.com/johnnyvaz1) | johnnyvaz@johnnyvaz.com.br |
 
 <br />
-### Métodos de Desenvolvimento de Software:
 
+### Métodos de Desenvolvimento de Software:
 | Membro                  | Usuário git                     | Email             |
 | ----------------------- | ------------------------------- | ----------------- |
 
