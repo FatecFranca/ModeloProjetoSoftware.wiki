@@ -17,7 +17,6 @@
 <br />
 
 ### Métodos de Desenvolvimento de Software:
-| Membro                  | Usuário git                     | Email             |
-| ----------------------- | ------------------------------- | ----------------- |
-
-Johnny Vaz | [@johnnyvaz1](https://github.com/johnnyvaz1) | johnnyvaz@johnnyvaz.com.br
+| Membro                  | Usuário git                                  | Email             |
+| ----------------------- | -------------------------------------------- | -------------------------- |
+| Johnny Vaz              | [@johnnyvaz1](https://github.com/johnnyvaz1) | johnnyvaz@johnnyvaz.com.br
