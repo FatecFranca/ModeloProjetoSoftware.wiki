@@ -1,20 +1,38 @@
-* [Atas](https://github.com/FatecFranca/ModeloProjetoSoftware/wiki/Modelo-de-Ata)
-* [Como criar Tarefa](https://github.com/FatecFranca/ModeloProjetoSoftware/wiki/Procedimento-para-Criar-uma-tarefa)
+## 🏠 Início
+- [Home](Home)
+- [Guia Rápido](Guia-Rapido)
+- [Glossário](Glossario)
+- [FAQ](FAQ)
 
-## Planos de Projeto
-* [Gerenciamento do Projeto](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/Gerenciamento-de-Projeto)
-* [Gerenciamento de Escopo](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/Gerenciamento-de-Escopo)
-* [Gerenciamento de Comunicação](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/Gerenciamento-de-Comunicação)
-* [Gerenciamento de Tempo](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/Gerenciamento-de-Tempo)
-* [Gerenciamento de Aquisições](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/Gerenciamento-de-Aquisições)
-* [Gerenciamento de Custos](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/Gerenciamento-de-Custos)
-* [Gerenciamento de Recursos Humanos](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/Gerenciamento-de-Recursos-Humanos)
-* [Gerenciamento de Riscos](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/Gerenciamento-de-Riscos)
-* [Gerenciamento de Qualidade](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/Gerenciamento-de-Qualidade)
+## 🔧 Comandos
+- [/speckit.init](Comandos/Init)
+- [/speckit.specify](Comandos/Specify)
+- [/speckit.clarify](Comandos/Clarify)
+- [/speckit.analyze](Comandos/Analyze)
+- [/speckit.plan](Comandos/Plan)
+- [/speckit.tasks](Comandos/Tasks)
+- [/speckit.taskstoissues](Comandos/TasksToIssues)
+- [/speckit.checklist](Comandos/Checklist)
+- [/speckit.implement](Comandos/Implement)
+- [/speckit.constitution](Comandos/Constitution)
 
+## 💡 Aprenda Mais
+- [Boas Práticas](Boas-Praticas)
+- [Exercícios Práticos](Exercicios/)
+- [Projeto Final](Exercicios/Projeto-Final)
 
-### Acompanhamentos do Projeto
-* [Acompanhamento Tempo](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/Acompanhamento-do-Tempo)
-* [Acompanhamento Custos](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/Acompanhamento-dos-Custos)
-* [Acompanhamento Riscos](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/Acompanhamento-dos-Riscos)
-* [Acompanhamento Qualidade](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/Acompanhamento-Métricas-de-Qualidade)
+## 📚 Referência
+- [Apêndice PMBOK](Apendice-PMBOK)
+- [Changelog do Framework](Changelog)
+- [Legacy Map](Legacy-Map)
+
+## 📂 Legado (referência histórica)
+- [Gerenciamento de Escopo](Gerenciamento-de-Escopo)
+- [Gerenciamento de Tempo](Gerenciamento-de-Tempo)
+- [Gerenciamento de Custos](Gerenciamento-de-Custos)
+- [Gerenciamento de Riscos](Gerenciamento-de-Riscos)
+- [Gerenciamento de Comunicação](Gerenciamento-de-Comunicação)
+- [Gerenciamento de Recursos Humanos](Gerenciamento-de-Recursos-Humanos)
+- [Gerenciamento de Aquisições](Gerenciamento-de-Aquisições)
+- [Processo](Processo)
+- [Dia-a-Dia Desenvolvimento](Dia-a-Dia-Desenvolvimento)
